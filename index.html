@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT қазақ тілі</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1976d2;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #0d47a1;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #0d47a1;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        button {
+            background-color: #1976d2;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #1565c0;
+        }
+        #quiz-result {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        .topic {
+            background-color: #e3f2fd;
+            padding: 10px;
+            border-left: 5px solid #1976d2;
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin: 10px 0;
+        }
+        select {
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ІТ саласындағы қазақ тілі</h1>
+        <p>Цифрлық дәуірге бейімделу үшін IT терминдерін үйрену</p>
+    </header>
+
+    <nav>
+        <a href="#dictionary">Сөздік</a>
+        <a href="#topics">Тақырыптар</a>
+        <a href="#quiz">Тест</a>
+    </nav>
+
+    <main>
+        <!-- Словарь -->
+        <section id="dictionary">
+            <h2>IT сөздігі</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Қазақша</th>
+                        <th>Ағылшынша</th>
+                        <th>Сипаттама</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Бағдарламалау</td>
+                        <td>Programming</td>
+                        <td>Компьютерге тапсырмаларды орындауды үйрету үшін арнайы код жазу процесі.</td>
+                    </tr>
+                    <tr>
+                        <td>Деректер базасы</td>
+                        <td>Database</td>
+                        <td>Ақпаратты ұйымдастырылған түрде сақтау және онымен жұмыс істеу жүйесі.</td>
+                    </tr>
+                    <tr>
+                        <td>Желілік қауіпсіздік</td>
+                        <td>Network Security</td>
+                        <td>Компьютерлік желілерді зиянды шабуылдардан, вирустардан және рұқсатсыз кіруден қорғау шаралары.</td>
+                    </tr>
+                    <tr>
+                        <td>Жасанды интеллект</td>
+                        <td>Artificial Intelligence</td>
+                        <td>Компьютерлік жүйелерге адам секілді ойлау және шешім қабылдау қабілетін беру технологиясы.</td>
+                    </tr>
+                    <tr>
+                        <td>Веб-дизайн</td>
+                        <td>Web Design</td>
+                        <td>Сайттарды визуалды түрде жобалау және қолданушыға ыңғайлы етіп жасау процесі.</td>
+                    </tr>
+                    <tr>
+                        <td>Алгоритм</td>
+                        <td>Algorithm</td>
+                        <td>Белгілі бір нәтижеге жету үшін қадам-қадам бойынша жасалатын нұсқаулар жиынтығы.</td>
+                    </tr>
+                    <tr>
+                        <td>Құпиялау</td>
+                        <td>Encryption</td>
+                        <td>Ақпаратты қауіпсіз сақтау немесе жіберу үшін оны кодтау процесі.</td>
+                    </tr>
+                    <tr>
+                        <td>Бұлттық есептеу</td>
+                        <td>Cloud Computing</td>
+                        <td>Деректер мен бағдарламаларды интернет арқылы қашықтан қолдану және сақтау әдісі.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Тақырыптар -->
+        <section id="topics">
+            <h2>Тақырыптар</h2>
+            <div class="topic">
+                <h3>Бағдарламалау</h3>
+                <p>Бағдарламалау — компьютер бағдарламаларын жазу процесі. Python, Java, JavaScript тілдері жиі қолданылады. Бағдарламалау арқылы түрлі қосымшалар мен сайттар жасалады.</p>
+            </div>
+            <div class="topic">
+                <h3>Деректер базасы</h3>
+                <p>Деректер базасы — ақпаратты сақтау және басқару жүйесі. SQL және NoSQL базалары мәліметтерді ұйымдастырып, қолдануға мүмкіндік береді.</p>
+            </div>
+            <div class="topic">
+                <h3>Желілік қауіпсіздік</h3>
+                <p>Желілік қауіпсіздік — компьютер желісін қорғау шаралары. Фаерволдар, шифрлау, антивирус бағдарламалары қолданылады. Бұл деректердің қауіпсіздігін қамтамасыз етеді.</p>
+            </div>
+        </section>
+
+        <!-- Мини-тест -->
+        <section id="quiz">
+            <h2>Тест: 5 сұрақ</h2>
+            <p>Төмендегі сұрақтарға дұрыс жауап таңдаңыз:</p>
+
+            <label>1. Бағдарламалау ағылшынша қалай айтылады?
+                <select id="q1">
+                    <option value="">--Таңдаңыз--</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Database">Database</option>
+                    <option value="Network Security">Network Security</option>
+                </select>
+            </label>
+
+            <label>2. Деректер базасы ағылшынша қалай айтылады?
+                <select id="q2">
+                    <option value="">--Таңдаңыз--</option>
+                    <option value="Database">Database</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Artificial Intelligence">Artificial Intelligence</option>
+                </select>
+            </label>
+
+            <label>3. Желілік қауіпсіздік ағылшынша қалай айтылады?
+                <select id="q3">
+                    <option value="">--Таңдаңыз--</option>
+                    <option value="Network Security">Network Security</option>
+                    <option value="Web Design">Web Design</option>
+                    <option value="Programming">Programming</option>
+                </select>
+            </label>
+
+            <label>4. Python қай саламен байланысты?
+                <select id="q4">
+                    <option value="">--Таңдаңыз--</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Database">Database</option>
+                    <option value="Web Design">Web Design</option>
+                </select>
+            </label>
+
+            <label>5. Сайттарды безендіруді не атайды?
+                <select id="q5">
+                    <option value="">--Таңдаңыз--</option>
+                    <option value="Web Design">Web Design</option>
+                    <option value="Artificial Intelligence">Artificial Intelligence</option>
+                    <option value="Network Security">Network Security</option>
+                </select>
+            </label>
+
+            <button onclick="checkQuiz()">Тексеру</button>
+            <div id="quiz-result"></div>
+        </section>
+    </main>
+
+    <script>
+        function checkQuiz() {
+            let score = 0;
+            if(document.getElementById('q1').value === 'Programming') score++;
+            if(document.getElementById('q2').value === 'Database') score++;
+            if(document.getElementById('q3').value === 'Network Security') score++;
+            if(document.getElementById('q4').value === 'Programming') score++;
+            if(document.getElementById('q5').value === 'Web Design') score++;
+            document.getElementById('quiz-result').innerText = "Сіз " + score + " / 5 дұрыс жауап бердіңіз!";
+        }
+    </script>
+</body>
+</html>
